@@ -1,4 +1,4 @@
-const CACHE = 'gastos-camboriu-v18';
+const CACHE = 'gastos-camboriu-v19';
 const BASE_URL = new URL('./', self.location.href);
 const INDEX_URL = new URL('index.html', BASE_URL).href;
 const APP_FILES = ['', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'].map(path => new URL(path, BASE_URL).href);
